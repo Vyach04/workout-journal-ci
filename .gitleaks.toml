@@ -1,0 +1,8 @@
+[extend]
+useDefault = true
+
+[[rules]]
+id = "training-demo-secret"
+description = "Synthetic training secret"
+regex = '''TRAINING_DEMO_SECRET\s*=\s*demo_[0-9a-f]{24}'''
+keywords = ["TRAINING_DEMO_SECRET"]
